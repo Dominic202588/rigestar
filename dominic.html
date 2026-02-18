@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ONLINE REGISTRATION</title>
+</head>
+<body>
+    <H1>ONLINE REGISTRATION</H1>
+    <form action="online.ph" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="please enter full name"><br>
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" placeholder="enter required"><br>
+        <GENDER for="age">Age:</GENDER><br>
+        <input type="number" id="age" name="age" placeholder="enter age"><br>
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="enter phone number"><br>
+        <LABEL for="address">Address:</LABEL><br>
+        <input type="text" id="address" name="address" placeholder="enter address"><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="enter email"><br>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="enter password"><br><br>
+        <label for="confirm_password">Confirm Password:</label><br>
+        <input type="password" id="confirm_password" name="confirm_password" placeholder="confirm password"><br><br>
+        <label for="gender">Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male" placeholder="enter gender">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>  
+        <label for="country">Country:</label><br>
+        <select id="country" name="country" placeholder="enter country">
+            <option value="india">PHILIPHINES</option>
+            <option value="usa">AMERICA</option>
+            <option value="uk">TAIWAN</option>
+            <option value="australia">Australia</option>
+        </select><br><br>
+        <label for="terms">I agree to the terms and conditions:</label>
+        <input type="checkbox" id="terms" name="terms" placeholder="please agree to terms"><br><br>     
+
+        <input type="SUBMIT" value="SUBMIT" style="background-color: white;">
+    </form> 
+    <input type="button" value="THANK YOU" style="background-color: white;" onclick="alert('Thank you for registering!')">   
+    <br></body>
+      <label type="button" value="DATA HISTORY" style="background-color: white;" onclick="history.back()">BACK</label>     
+                           
+</body>
+</html>     
